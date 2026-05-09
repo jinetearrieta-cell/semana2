@@ -1,0 +1,12 @@
+Saber usar una terminal es importante porque ayuda a un desarrollador a trabajar mas rapido y con mas
+orden dentro de un proyecto. Desde ahi puedes entrar a carpetas, crear archivos, mover cosas y ejecutar
+ herramientas sin depender de la interfaz grafica.
+
+ Ademas, muchas herramientas de programacion semusan desde la termina, como git o node.js tambien es
+ muy util cuando trabajas en servidores o proyectos grandes.
+
+ la terminal permite tener mas tiempo y trabajar de forma mas profesional. tambnien ayuda a entender 
+ mejor como profesional. tambien ayuda a entender mejor como esta mas organizado un sistema y como
+ funcionan  los proyectos por dentro. con practica, se vuelve una herramienta basica y muy util 
+ para cualquier programador.
+ 
